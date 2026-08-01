@@ -24,6 +24,10 @@ Building scalable backend applications with Node.js & NestJS.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="Python"/>&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/swagger" height="50" alt="Swagger"/>
 
+<br>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50" alt="PostgreSQL"/>
+
 </div>
 
 <br>
